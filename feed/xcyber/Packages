@@ -2010,20 +2010,21 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-videoenhancement
-Version: 6.0+git38234+b8ee4290+b8ee429ab2-r1
+Version: 6.0+git38234+b8ee4290+b8ee429ab2-r1.xcve1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: a00062c862a452bacc2ddd25ba22348c
-Size: 16084
-Filename: enigma2-plugin-systemplugins-videoenhancement_6.0+git38234+b8ee4290+b8ee429ab2-r1_xcyber.ipk
+MD5Sum: e1725844aba0ef611aadcd0667141471
+Size: 12612
+Filename: enigma2-plugin-systemplugins-videoenhancement_6.0+git38234+b8ee4290+b8ee429ab2-r1.xcve1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-videoenhancement
 OE: enigma2
 HomePage: https://www.openbh.net
 License: GPL-2.0-only
 Priority: optional
+SHA256sum: d79a17cf8ed0044b384edaf90c213d8464e83e81c2b8b3e373ade65fb5939fc6
 
 Package: enigma2-plugin-systemplugins-videotune
 Version: 6.0+git38234+b8ee4290+b8ee429ab2-r1
