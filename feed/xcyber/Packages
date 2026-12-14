@@ -17928,14 +17928,14 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: xc-boot-files
-Version: 1.0-r6
+Version: 1.0-r8
 Depends: util-linux-blkid
 Section: base
 Architecture: xcyber
 Maintainer: OpenBh
-MD5Sum: aa321ede50ab79844a36c3d88fe28726
-Size: 28252142
-Filename: xc-boot-files_1.0-r6_xcyber.ipk
+MD5Sum: 8239f92822b1977478bf14b6aec2fc5b
+Size: 28253040
+Filename: xc-boot-files_1.0-r8_xcyber.ipk
 Source: xc-boot-files_1.0.bb
 Description: XC boot menu and USB recovery, copied to the boot drive on update
 OE: xc-boot-files
@@ -18450,14 +18450,14 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: xc-recovery-tools
-Version: 1.0-r0
+Version: 1.0-r2
 Depends: python3-core, python3-crypt, python3-email, python3-fcntl, python3-html, python3-io, python3-json, python3-netclient, python3-netserver, python3-threading, util-linux-blkid
 Section: base
 Architecture: xcyber
 Maintainer: OpenBh
-MD5Sum: 1d7710c616038129996cabdf451f5025
-Size: 119622
-Filename: xc-recovery-tools_1.0-r0_xcyber.ipk
+MD5Sum: f17c4709c51a6ca2ef0e0c6ac08611a6
+Size: 120074
+Filename: xc-recovery-tools_1.0-r2_xcyber.ipk
 Source: xc-recovery-tools_1.0.bb
 Description: XC boot menu and recovery tools: team logos, learned remotes, Wi-Fi, services and the web interface on port 8080
 OE: xc-recovery-tools
