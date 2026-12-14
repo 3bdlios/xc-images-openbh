@@ -1528,32 +1528,32 @@ License: MIT
 Priority: optional
 
 Package: enigma2-plugin-extensions-addremote-doc
-Version: 0.3.3-r0
+Version: 0.3.3-r1
 Section: doc
 Architecture: xcyber
 Maintainer: OpenBh
-MD5Sum: 5b1f6aecfc2ff977131d9fc71956dc6c
-Size: 6698
-Filename: enigma2-plugin-extensions-addremote-doc_0.3.3-r0_xcyber.ipk
+MD5Sum: 6347c91ec6bcf6576d5d1d2b116cfafd
+Size: 6712
+Filename: enigma2-plugin-extensions-addremote-doc_0.3.3-r1_xcyber.ipk
 Source: enigma2-plugin-extensions-addremote_0.3.3.bb
-Description: Add Remote: learn any IR remote (Fares, MIT) with faster held-key repeat on XC - Documentation files
+Description: Add Remote: learn any IR remote (Fares, MIT) with faster held-key repeat on XC and the XC boot menu - Documentation files
 OE: enigma2-plugin-extensions-addremote
 HomePage: https://www.openbh.net
 License: MIT
 Priority: optional
 
 Package: enigma2-plugin-extensions-addremote
-Version: 0.3.3-r0
+Version: 0.3.3-r1
 Depends: enigma2, python3-core, python3-json
-Recommends: update-rc.d
+Recommends: update-rc.d, xc-recovery-tools
 Section: base
 Architecture: xcyber
 Maintainer: OpenBh
-MD5Sum: c04db60812e52f120a76435973521a84
-Size: 29070
-Filename: enigma2-plugin-extensions-addremote_0.3.3-r0_xcyber.ipk
+MD5Sum: 6c096dbdee0d49ea1c07ff5533408eba
+Size: 29958
+Filename: enigma2-plugin-extensions-addremote_0.3.3-r1_xcyber.ipk
 Source: enigma2-plugin-extensions-addremote_0.3.3.bb
-Description: Add Remote: learn any IR remote (Fares, MIT) with faster held-key repeat on XC
+Description: Add Remote: learn any IR remote (Fares, MIT) with faster held-key repeat on XC and the XC boot menu
 OE: enigma2-plugin-extensions-addremote
 HomePage: https://www.openbh.net
 License: MIT
@@ -2018,13 +2018,11 @@ Maintainer: OE-Alliance
 MD5Sum: e1725844aba0ef611aadcd0667141471
 Size: 12612
 Filename: enigma2-plugin-systemplugins-videoenhancement_6.0+git38234+b8ee4290+b8ee429ab2-r1.xcve1_xcyber.ipk
-Source: enigma2.bb
 Description: systemplugins-videoenhancement
 OE: enigma2
 HomePage: https://www.openbh.net
 License: GPL-2.0-only
 Priority: optional
-SHA256sum: d79a17cf8ed0044b384edaf90c213d8464e83e81c2b8b3e373ade65fb5939fc6
 
 Package: enigma2-plugin-systemplugins-videotune
 Version: 6.0+git38234+b8ee4290+b8ee429ab2-r1
@@ -16061,31 +16059,31 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: oe-alliance-remote-dev
-Version: 6.0+git146+5f644b40+5f644b4b34-r3-xcyber
-Recommends: oe-alliance-remote (= 6.0+git146+5f644b40+5f644b4b34-r3-xcyber)
+Version: 6.0+git148+1935acc0+1935acc3cd-r3-xcyber.xc1
+Recommends: oe-alliance-remote (= 6.0+git148+1935acc0+1935acc3cd-r3-xcyber.xc1)
 Section: devel
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 8c8d2d757972959e8c794c90583296c6
-Size: 664
-Filename: oe-alliance-remote-dev_6.0+git146+5f644b40+5f644b4b34-r3-xcyber_xcyber.ipk
+MD5Sum: 4dbb63321c80bdfb11fd27ee6bf5462f
+Size: 668
+Filename: oe-alliance-remote-dev_6.0+git148+1935acc0+1935acc3cd-r3-xcyber.xc1_xcyber.ipk
 Source: oe-alliance-remote.bb
-Description: oe-alliance-remote version 6.0+git-r3-xcyber - Development files
+Description: oe-alliance-remote version 6.0+git-r3-xcyber.xc1 - Development files
 OE: oe-alliance-remote
 HomePage: https://www.openbh.net
 License: GPL-2.0-or-later
 Priority: optional
 
 Package: oe-alliance-remote
-Version: 6.0+git146+5f644b40+5f644b4b34-r3-xcyber
+Version: 6.0+git148+1935acc0+1935acc3cd-r3-xcyber.xc1
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: e48640ea4a12e4c15fd5c3b2eae9b6cb
-Size: 216468
-Filename: oe-alliance-remote_6.0+git146+5f644b40+5f644b4b34-r3-xcyber_xcyber.ipk
+MD5Sum: 0b4392f2a2af93041975eed02a10a260
+Size: 216506
+Filename: oe-alliance-remote_6.0+git148+1935acc0+1935acc3cd-r3-xcyber.xc1_xcyber.ipk
 Source: oe-alliance-remote.bb
-Description: oe-alliance-remote version 6.0+git-r3-xcyber
+Description: oe-alliance-remote version 6.0+git-r3-xcyber.xc1
 OE: oe-alliance-remote
 HomePage: https://www.openbh.net
 License: GPL-2.0-or-later
@@ -17930,14 +17928,14 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: xc-boot-files
-Version: 1.0-r5
+Version: 1.0-r6
 Depends: util-linux-blkid
 Section: base
 Architecture: xcyber
 Maintainer: OpenBh
-MD5Sum: c6dd84ca3869b99d14421d994fbc0e73
-Size: 25218342
-Filename: xc-boot-files_1.0-r5_xcyber.ipk
+MD5Sum: aa321ede50ab79844a36c3d88fe28726
+Size: 28252142
+Filename: xc-boot-files_1.0-r6_xcyber.ipk
 Source: xc-boot-files_1.0.bb
 Description: XC boot menu and USB recovery, copied to the boot drive on update
 OE: xc-boot-files
@@ -18451,6 +18449,22 @@ HomePage: https://www.openbh.net
 License: GPL-3.0-only
 Priority: optional
 
+Package: xc-recovery-tools
+Version: 1.0-r0
+Depends: python3-core, python3-crypt, python3-email, python3-fcntl, python3-html, python3-io, python3-json, python3-netclient, python3-netserver, python3-threading, util-linux-blkid
+Section: base
+Architecture: xcyber
+Maintainer: OpenBh
+MD5Sum: 1d7710c616038129996cabdf451f5025
+Size: 119622
+Filename: xc-recovery-tools_1.0-r0_xcyber.ipk
+Source: xc-recovery-tools_1.0.bb
+Description: XC boot menu and recovery tools: team logos, learned remotes, Wi-Fi, services and the web interface on port 8080
+OE: xc-recovery-tools
+HomePage: https://www.openbh.net
+License: GPL-2.0-only
+Priority: optional
+
 Package: xc-recovery
 Version: git6+01f8941+45+fa5c8b10+01f89416f2+fa5c8b14f5-r1
 Depends: libc6 (>= 2.44+git0+34106fee69)
@@ -18519,14 +18533,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: xc-system
-Version: 1.0-r12
-Depends: kernel-module-dm-mod, kernel-module-dm-snapshot, libc6 (>= 2.44+git0+34106fee69), python3-core, python3-ctypes, python3-json
+Version: 1.0-r16
+Depends: kernel-module-dm-mod, kernel-module-dm-snapshot, libc6 (>= 2.44+git0+34106fee69), python3-core, python3-ctypes, python3-json, xc-recovery-tools
 Section: base
 Architecture: xcyber
 Maintainer: OpenBh
-MD5Sum: 567cc4e170fef4f21ed12cd10260b642
-Size: 14040
-Filename: xc-system_1.0-r12_xcyber.ipk
+MD5Sum: fde12e6ebc580baeefbed17e14d6e944
+Size: 17904
+Filename: xc-system_1.0-r16_xcyber.ipk
 Source: xc-system_1.0.bb
 Description: XCONN X-CYBER system fixes: reboot to the boot drive, Android once, boot options, DHCP address kept, plugin audio on HDMI, SD card start, deep standby wake
 OE: xc-system
