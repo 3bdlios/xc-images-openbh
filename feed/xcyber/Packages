@@ -17928,14 +17928,14 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: xc-boot-files
-Version: 1.0-r8
+Version: 1.0-r9
 Depends: util-linux-blkid
 Section: base
 Architecture: xcyber
 Maintainer: OpenBh
-MD5Sum: 8239f92822b1977478bf14b6aec2fc5b
-Size: 28253040
-Filename: xc-boot-files_1.0-r8_xcyber.ipk
+MD5Sum: 6b8639047300b6ccfa86b6f1f3287f5a
+Size: 28253166
+Filename: xc-boot-files_1.0-r9_xcyber.ipk
 Source: xc-boot-files_1.0.bb
 Description: XC boot menu and USB recovery, copied to the boot drive on update
 OE: xc-boot-files
